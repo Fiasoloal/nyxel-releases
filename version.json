@@ -1,14 +1,14 @@
 {
-    "launcher":  {
-                     "version":  "1.1.1",
-                     "url":  "https://raw.githubusercontent.com/Fiasoloal/nyxel-releases/main/launcher-1.1.1/NyxelLauncher.exe",
-                     "sha1":  "ead1141c0902125207e81c1bfabde897c8ba14b5",
-                     "size":  75927189
-                 },
-    "mod":  {
-                "version":  "0.2.0",
-                "url":  "https://raw.githubusercontent.com/Fiasoloal/nyxel-releases/main/mod-0.2.0/nyxel.jar",
-                "sha1":  "05fd727481f94a136aa74c6c6fa962a8423b2dd1",
-                "size":  955610
-            }
+  "launcher": {
+    "version": "1.1.2",
+    "url": "https://raw.githubusercontent.com/Fiasoloal/nyxel-releases/main/launcher-1.1.2/NyxelLauncher.exe",
+    "sha1": "6b7551de89516bf2171ed158a2ac039ab6ed9210",
+    "size": 75926677
+  },
+  "mod": {
+    "version": "0.2.0",
+    "url": "https://raw.githubusercontent.com/Fiasoloal/nyxel-releases/main/mod-0.2.0/nyxel.jar",
+    "sha1": "05fd727481f94a136aa74c6c6fa962a8423b2dd1",
+    "size": 955610
+  }
 }
