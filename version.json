@@ -6,9 +6,9 @@
     "size": 75988117
   },
   "mod": {
-    "version": "0.2.7",
-    "url": "https://raw.githubusercontent.com/Fiasoloal/nyxel-releases/main/mod-0.2.7/nyxel.jar",
-    "sha1": "2ad3eb0f35b7f3239b768cb3c52a45870c8812f9",
-    "size": 1359413
+    "version": "0.2.8",
+    "url": "https://raw.githubusercontent.com/Fiasoloal/nyxel-releases/main/mod-0.2.5/nyxel.jar",
+    "sha1": "29e83501bbfd50e5391ef3d3f5c070e05520207d",
+    "size": 1355142
   }
 }
