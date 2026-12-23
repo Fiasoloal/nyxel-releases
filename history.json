@@ -14,6 +14,31 @@
   ],
   "launcher": [
     {
+      "version": "1.3.0-beta.8",
+      "notes": [
+        {
+          "ru": "Кнопка Discord на главном экране.",
+          "en": "A Discord button on the main screen.",
+          "uk": "Кнопка Discord на головному екрані."
+        },
+        {
+          "ru": "Nyxel Visual 0.12.0-beta.7: новые небеса, погода, реалистичная вода и лучи над сундуками.",
+          "en": "Nyxel Visual 0.12.0-beta.7: new skies, weather, realistic water and light beams above chests.",
+          "uk": "Nyxel Visual 0.12.0-beta.7: нові небеса, погода, реалістична вода та промені над скринями."
+        },
+        {
+          "ru": "Вкладка «Оптимизация» с четырьмя режимами.",
+          "en": "An Optimization tab with four modes.",
+          "uk": "Вкладка «Оптимізація» з чотирма режимами."
+        },
+        {
+          "ru": "Друзья видят твой след, круг на земле и значок Nyxel.",
+          "en": "Friends see your trail, the circle on the ground and the Nyxel badge.",
+          "uk": "Друзі бачать твій слід, коло на землі та значок Nyxel."
+        }
+      ]
+    },
+    {
       "version": "1.3.0-beta.2",
       "notes": [
         {
