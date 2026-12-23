@@ -1,0 +1,14 @@
+{
+  "launcher": {
+    "version": "1.0.0",
+    "url": "https://raw.githubusercontent.com/Fiasoloal/nyxel-releases/main/launcher-1.2.0/NyxelLauncher.exe",
+    "sha1": "1d5560ef239797375c20e89f5c9ff415002d104f",
+    "size": 99276486
+  },
+  "mod": {
+    "version": "0.1.0",
+    "url": "https://raw.githubusercontent.com/Fiasoloal/nyxel-releases/main/mod-0.3.3/nyxel.jar",
+    "sha1": "db306d1fb387d9e85a5e3c050170fd827ab5dad6",
+    "size": 9994419
+  }
+}
