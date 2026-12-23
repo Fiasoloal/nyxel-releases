@@ -2,274 +2,29 @@
   "schema": 1,
   "client": [
     {
-      "version": "0.3.3",
+      "version": "0.4.0-beta.1",
       "notes": [
         {
-          "ru": "Фон с красной луной при загрузке игры и в меню.",
-          "en": "A red moon background while the game loads and in the menus.",
-          "uk": "Фон із червоним місяцем під час завантаження гри та в меню."
-        },
-        {
-          "ru": "Вкладки, полосы прокрутки, поля текста и выбранная строка в стиле Nyxel.",
-          "en": "Tabs, scroll bars, text fields and the selected row in the style of Nyxel.",
-          "uk": "Вкладки, смуги прокрутки, текстові поля та вибраний рядок у стилі Nyxel."
-        },
-        {
-          "ru": "Функции не менялись.",
-          "en": "No functions were changed.",
-          "uk": "Функції не змінювалися."
-        }
-      ]
-    },
-    {
-      "version": "0.3.1",
-      "notes": [
-        {
-          "ru": "Добавлены профили настроек, поиск с переключателями модулей и справка по командам.",
-          "en": "Added settings profiles, module toggles in search and a command reference.",
-          "uk": "Додано профілі налаштувань, перемикачі модулів у пошуку та довідку команд."
-        },
-        {
-          "ru": "Обновлены главное меню, экран загрузки и меню паузы. Добавлен быстрый выбор языка.",
-          "en": "Updated the main menu, loading screen and pause menu. Added quick language selection.",
-          "uk": "Оновлено головне меню, екран завантаження й меню паузи. Додано швидкий вибір мови."
-        },
-        {
-          "ru": "Расширены настройки функций.",
-          "en": "Expanded the settings of the functions.",
-          "uk": "Розширено налаштування функцій."
-        }
-      ]
-    },
-    {
-      "version": "0.3.0-alpha.5",
-      "notes": [
-        {
-          "ru": "Предварительная сборка Nyxel для Minecraft 26.3.",
-          "en": "Preview build of Nyxel for Minecraft 26.3.",
-          "uk": "Попередня збірка Nyxel для Minecraft 26.3."
-        }
-      ]
-    },
-    {
-      "version": "0.2.9",
-      "notes": [
-        {
-          "ru": "Служебное обновление для возврата клиента к сборке 0.2.4.",
-          "en": "Delivery update used to roll the client back to build 0.2.4.",
-          "uk": "Службове оновлення для повернення клієнта до збірки 0.2.4."
-        }
-      ]
-    },
-    {
-      "version": "0.2.7",
-      "notes": [
-        {
-          "ru": "Архивный выпуск. Подробные заметки не сохранены.",
-          "en": "Archived release. Detailed notes were not retained.",
-          "uk": "Архівний випуск. Докладні нотатки не збережено."
-        }
-      ]
-    },
-    {
-      "version": "0.2.6",
-      "notes": [
-        {
-          "ru": "Архивный выпуск. Подробные заметки не сохранены.",
-          "en": "Archived release. Detailed notes were not retained.",
-          "uk": "Архівний випуск. Докладні нотатки не збережено."
-        }
-      ]
-    },
-    {
-      "version": "0.2.5",
-      "notes": [
-        {
-          "ru": "Архивный выпуск. Подробные заметки не сохранены.",
-          "en": "Archived release. Detailed notes were not retained.",
-          "uk": "Архівний випуск. Докладні нотатки не збережено."
-        }
-      ]
-    },
-    {
-      "version": "0.2.4",
-      "notes": [
-        {
-          "ru": "Предыдущая стабильная сборка; при откате доставлялась под номером обновления 0.2.9.",
-          "en": "Previous stable build; delivered as update 0.2.9 during rollback.",
-          "uk": "Попередня стабільна збірка; під час відкату доставлялася як оновлення 0.2.9."
-        }
-      ]
-    },
-    {
-      "version": "0.2.3",
-      "notes": [
-        {
-          "ru": "Архивный выпуск. Подробные заметки не сохранены.",
-          "en": "Archived release. Detailed notes were not retained.",
-          "uk": "Архівний випуск. Докладні нотатки не збережено."
-        }
-      ]
-    },
-    {
-      "version": "0.2.2",
-      "notes": [
-        {
-          "ru": "Архивный выпуск. Подробные заметки не сохранены.",
-          "en": "Archived release. Detailed notes were not retained.",
-          "uk": "Архівний випуск. Докладні нотатки не збережено."
-        }
-      ]
-    },
-    {
-      "version": "0.2.1",
-      "notes": [
-        {
-          "ru": "Архивный выпуск. Подробные заметки не сохранены.",
-          "en": "Archived release. Detailed notes were not retained.",
-          "uk": "Архівний випуск. Докладні нотатки не збережено."
-        }
-      ]
-    },
-    {
-      "version": "0.2.0",
-      "notes": [
-        {
-          "ru": "Архивный выпуск. Подробные заметки не сохранены.",
-          "en": "Archived release. Detailed notes were not retained.",
-          "uk": "Архівний випуск. Докладні нотатки не збережено."
+          "ru": "Nyxel Core - основной клиент: своё меню, поиск и профили.",
+          "en": "Nyxel Core - the main client: its own menu, search and profiles.",
+          "uk": "Nyxel Core - основний клієнт: своє меню, пошук і профілі."
         }
       ]
     }
   ],
   "launcher": [
     {
-      "version": "1.2.0",
+      "version": "1.3.0-beta.1",
       "notes": [
         {
-          "ru": "Новый клиент Nyxel Visual 0.11.0 для Minecraft 26.3: только красота, меню на правом Shift.",
-          "en": "New client Nyxel Visual 0.11.0 for Minecraft 26.3: visuals only, the menu opens with the right Shift.",
-          "uk": "Новий клієнт Nyxel Visual 0.11.0 для Minecraft 26.3: лише краса, меню на правому Shift."
+          "ru": "Minecraft с двумя клиентами в одном окне.",
+          "en": "Minecraft with two clients in one window.",
+          "uk": "Minecraft із двома клієнтами в одному вікні."
         },
         {
-          "ru": "В нём 19 плашек HUD, свой прицел, ник и чат над головой, зум, карта с метками, погода, небо, удары, 3D-тело, плащи, крылья и 5 конфигов.",
-          "en": "It has 19 HUD plates, your own crosshair, names and chat above heads, zoom, a map with marks, weather, sky, hits, a 3D body, capes, wings and 5 configs.",
-          "uk": "У ньому 19 плашок HUD, свій приціл, нік і чат над головою, зум, мапа з мітками, погода, небо, удари, 3D-тіло, плащі, крила та 5 конфігів."
-        },
-        {
-          "ru": "Новое оформление лаунчера: свой фон, цвета и частицы для каждого режима.",
-          "en": "A new look of the launcher: its own background, colors and particles for each mode.",
-          "uk": "Нове оформлення лаунчера: свій фон, кольори та частинки для кожного режиму."
-        },
-        {
-          "ru": "Карточки трёх версий Minecraft и один переключатель клиента.",
-          "en": "Cards of three Minecraft versions and one client switch.",
-          "uk": "Картки трьох версій Minecraft і один перемикач клієнта."
-        },
-        {
-          "ru": "Игрок в 3D со скином по нику, галерея скриншотов и список серверов.",
-          "en": "A 3D player with the skin of the nickname, a screenshot gallery and a server list.",
-          "uk": "Гравець у 3D зі скіном за ніком, галерея скриншотів і список серверів."
-        },
-        {
-          "ru": "Миры, моды, шейдеры и ресурспаки открываются прямо в лаунчере.",
-          "en": "Worlds, mods, shaders and resource packs open right in the launcher.",
-          "uk": "Світи, моди, шейдери та ресурспаки відкриваються просто в лаунчері."
-        },
-        {
-          "ru": "Проверка перед запуском, понятные причины вылетов и подбор настроек под ПК.",
-          "en": "A check before the start, clear crash reasons and settings that fit the PC.",
-          "uk": "Перевірка перед запуском, зрозумілі причини вильотів і підбір налаштувань під ПК."
-        }
-      ]
-    },
-    {
-      "version": "1.1.6",
-      "notes": [
-        {
-          "ru": "Добавлены языки RU / EN / UA с сохранением выбора.",
-          "en": "Added RU / EN / UA launcher languages with saved preferences.",
-          "uk": "Додано мови RU / EN / UA зі збереженням вибору."
-        },
-        {
-          "ru": "Добавлена проверка свободного места перед загрузкой.",
-          "en": "Added a free disk space check before downloads.",
-          "uk": "Додано перевірку вільного місця перед завантаженням."
-        },
-        {
-          "ru": "Добавлена история выпусков клиента и лаунчера с загрузкой из GitHub.",
-          "en": "Added separate client and launcher release history loaded from GitHub.",
-          "uk": "Додано окрему історію випусків клієнта й лаунчера із завантаженням із GitHub."
-        },
-        {
-          "ru": "Добавлена поддержка обозначений alpha, beta и rc.",
-          "en": "Added support for alpha, beta and rc version labels.",
-          "uk": "Додано підтримку позначень версій alpha, beta та rc."
-        },
-        {
-          "ru": "Исправлено отображение настроек и прокрутки.",
-          "en": "Fixed the settings layout and scrollbar appearance.",
-          "uk": "Виправлено відображення налаштувань і прокручування."
-        },
-        {
-          "ru": "Удалена карточка «Что нового».",
-          "en": "Removed the news card.",
-          "uk": "Видалено картку «Що нового»."
-        },
-        {
-          "ru": "Добавлено плавное закрытие и приостановка фоновых анимаций при неактивном окне.",
-          "en": "Added a smooth closing transition and paused background animations while the window is inactive.",
-          "uk": "Додано плавне закриття та призупинення фонових анімацій у неактивному вікні."
-        }
-      ]
-    },
-    {
-      "version": "1.1.5",
-      "notes": [
-        {
-          "ru": "Значок лаунчера заменён логотипом Nyxel.",
-          "en": "Launcher icon replaced with the Nyxel logo.",
-          "uk": "Значок лаунчера замінено логотипом Nyxel."
-        }
-      ]
-    },
-    {
-      "version": "1.1.4",
-      "notes": [
-        {
-          "ru": "Архивный выпуск. Подробные заметки не сохранены.",
-          "en": "Archived release. Detailed notes were not retained.",
-          "uk": "Архівний випуск. Докладні нотатки не збережено."
-        }
-      ]
-    },
-    {
-      "version": "1.1.3",
-      "notes": [
-        {
-          "ru": "Архивный выпуск. Подробные заметки не сохранены.",
-          "en": "Archived release. Detailed notes were not retained.",
-          "uk": "Архівний випуск. Докладні нотатки не збережено."
-        }
-      ]
-    },
-    {
-      "version": "1.1.2",
-      "notes": [
-        {
-          "ru": "Архивный выпуск. Подробные заметки не сохранены.",
-          "en": "Archived release. Detailed notes were not retained.",
-          "uk": "Архівний випуск. Докладні нотатки не збережено."
-        }
-      ]
-    },
-    {
-      "version": "1.1.1",
-      "notes": [
-        {
-          "ru": "Архивный выпуск. Подробные заметки не сохранены.",
-          "en": "Archived release. Detailed notes were not retained.",
-          "uk": "Архівний випуск. Докладні нотатки не збережено."
+          "ru": "Nyxel Visual 0.12.0-beta.1 - красота: HUD, карта, небо, плащи и крылья.",
+          "en": "Nyxel Visual 0.12.0-beta.1 - for looks: HUD, map, sky, capes and wings.",
+          "uk": "Nyxel Visual 0.12.0-beta.1 - краса: HUD, мапа, небо, плащі та крила."
         }
       ]
     }

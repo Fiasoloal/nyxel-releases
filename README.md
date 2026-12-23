@@ -2,6 +2,16 @@
 
 A Minecraft launcher for Windows. Pick a version, type your nickname and play.
 
+**[Download Nyxel Launcher 1.3.0-beta.1](https://github.com/Fiasoloal/nyxel-releases/raw/main/launcher-1.3.0-beta.1/NyxelLauncher.exe)**
+
+This is a beta, so some things may still change.
+
+| | Version |
+|---|---|
+| Nyxel Launcher | 1.3.0-beta.1 |
+| Nyxel Visual | 0.12.0-beta.1 |
+| Nyxel Core | 0.4.0-beta.1 |
+
 ## What's inside
 
 - Minecraft 26.3, 1.21.11 and 1.21.1
@@ -22,7 +32,7 @@ A Minecraft launcher for Windows. Pick a version, type your nickname and play.
 
 The launcher checks for updates by itself and offers to install them.
 
-There are no files to download yet. They will appear with the next release.
+Both clients come with it, there is nothing else to download by hand.
 
 - `version.json` - latest version numbers
 - `history.json` - what changed in each version
