@@ -14,6 +14,26 @@
   ],
   "launcher": [
     {
+      "version": "1.3.0-beta.9",
+      "notes": [
+        {
+          "ru": "Nyxel Visual 0.12.0-beta.9: шесть красивых смертей врага, друзья видят твою.",
+          "en": "Nyxel Visual 0.12.0-beta.9: six beautiful enemy deaths, friends see yours.",
+          "uk": "Nyxel Visual 0.12.0-beta.9: шість красивих смертей ворога, друзі бачать твою."
+        },
+        {
+          "ru": "Новое меню Nyxel Visual: карточки с картинками, живой экран и колонки.",
+          "en": "A new Nyxel Visual menu: cards with pictures, a live screen and columns.",
+          "uk": "Нове меню Nyxel Visual: картки з картинками, живий екран і колонки."
+        },
+        {
+          "ru": "На главном экране - плашка нашего будущего сервера.",
+          "en": "The main screen shows a plate of our future server.",
+          "uk": "На головному екрані - плашка нашого майбутнього сервера."
+        }
+      ]
+    },
+    {
       "version": "1.3.0-beta.8",
       "notes": [
         {

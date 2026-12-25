@@ -2,14 +2,14 @@
 
 A Minecraft launcher for Windows. Pick a version, type your nickname and play.
 
-**[Download Nyxel Launcher 1.3.0-beta.8](https://github.com/Fiasoloal/nyxel-releases/raw/main/launcher-1.3.0-beta.8/NyxelLauncher.exe)**
+**[Download Nyxel Launcher 1.3.0-beta.9](https://github.com/Fiasoloal/nyxel-releases/raw/main/launcher-1.3.0-beta.9/NyxelLauncher.exe)**
 
 This is a beta, so some things may still change.
 
 | | Version |
 |---|---|
-| Nyxel Launcher | 1.3.0-beta.8 |
-| Nyxel Visual | 0.12.0-beta.7 |
+| Nyxel Launcher | 1.3.0-beta.9 |
+| Nyxel Visual | 0.12.0-beta.9 |
 | Nyxel Core | 0.4.0-beta.1 |
 
 ## What's inside
@@ -26,7 +26,7 @@ This is a beta, so some things may still change.
 ## Clients
 
 - **Nyxel Core** - the main client with its own menu, setting profiles and search.
-- **Nyxel Visual** - the client for looks, made for Minecraft 26.3. HUD, crosshair, map, weather, skies, realistic water, hit animations, FPS modes, capes and wings. Press right Shift to open the menu.
+- **Nyxel Visual** - the client for looks, made for Minecraft 26.3. HUD, crosshair, map, weather, skies, realistic water, hit animations, kill effects, FPS modes, capes and wings. Press right Shift to open the menu.
 
 ## Community
 
