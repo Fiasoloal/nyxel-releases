@@ -2,13 +2,13 @@
 
 A Minecraft launcher for Windows. Pick a version, type your nickname and play.
 
-**[Download Nyxel Launcher 1.3.0-beta.9](https://github.com/Fiasoloal/nyxel-releases/raw/main/launcher-1.3.0-beta.9/NyxelLauncher.exe)**
+**[Download Nyxel Launcher 1.3.0-beta.10](https://github.com/Fiasoloal/nyxel-releases/raw/main/launcher-1.3.0-beta.10/NyxelLauncher.exe)**
 
 This is a beta, so some things may still change.
 
 | | Version |
 |---|---|
-| Nyxel Launcher | 1.3.0-beta.9 |
+| Nyxel Launcher | 1.3.0-beta.10 |
 | Nyxel Visual | 0.12.0-beta.9 |
 | Nyxel Core | 0.4.0-beta.1 |
 
@@ -36,7 +36,7 @@ Questions and news: [Discord](https://discord.gg/CZtWbUhvjP)
 
 The launcher checks for updates by itself and offers to install them.
 
-Both clients come with it and get their own updates, there is nothing else to download by hand.
+It downloads the client you pick on the first launch and keeps it up to date, there is nothing else to download by hand.
 
 - `version.json` - latest version numbers
 - `history.json` - what changed in each version

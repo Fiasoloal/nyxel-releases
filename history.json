@@ -14,6 +14,16 @@
   ],
   "launcher": [
     {
+      "version": "1.3.0-beta.10",
+      "notes": [
+        {
+          "ru": "Лаунчер стал легче: Nyxel Core и Nyxel Visual скачиваются отдельно, сразу самые новые.",
+          "en": "A lighter launcher: Nyxel Core and Nyxel Visual are downloaded separately, always the newest ones.",
+          "uk": "Лаунчер став легшим: Nyxel Core і Nyxel Visual завантажуються окремо, одразу найновіші."
+        }
+      ]
+    },
+    {
       "version": "1.3.0-beta.9",
       "notes": [
         {
