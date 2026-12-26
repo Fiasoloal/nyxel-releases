@@ -9,7 +9,7 @@ This is a beta, so some things may still change.
 | | Version |
 |---|---|
 | Nyxel Launcher | 1.3.0-beta.10 |
-| Nyxel Visual | 0.12.0-beta.14 |
+| Nyxel Visual | 0.12.0-beta.15 |
 | Nyxel Core | 0.4.0-beta.1 |
 
 ## What's inside

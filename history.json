@@ -2,6 +2,16 @@
   "schema": 1,
   "client": [
     {
+      "version": "0.12.0-beta.15",
+      "notes": [
+        {
+          "ru": "Nyxel Visual: в табе у игроков с Nyxel теперь стоит значок «N».",
+          "en": "Nyxel Visual: players with Nyxel now have the N badge in the player list.",
+          "uk": "Nyxel Visual: у табі в гравців з Nyxel тепер стоїть значок «N»."
+        }
+      ]
+    },
+    {
       "version": "0.12.0-beta.14",
       "notes": [
         {
