@@ -12,9 +12,9 @@
     "size": 9993879
   },
   "visual": {
-    "version": "0.12.0-beta.9",
-    "url": "https://raw.githubusercontent.com/Fiasoloal/nyxel-releases/main/visual-0.12.0-beta.9/nyxel-visual.jar",
-    "sha1": "96ad0f51f6dbe30c9548d05432fd1e4a81ef288b",
-    "size": 21332921
+    "version": "0.12.0-beta.11",
+    "url": "https://raw.githubusercontent.com/Fiasoloal/nyxel-releases/main/visual-0.12.0-beta.11/nyxel-visual.jar",
+    "sha1": "4e06fb0cefca97d093fe351cb4d0586f3b655e74",
+    "size": 21499961
   }
 }

@@ -2,6 +2,21 @@
   "schema": 1,
   "client": [
     {
+      "version": "0.12.0-beta.11",
+      "notes": [
+        {
+          "ru": "Nyxel Visual: новое небо «Вечное Цукуёми» - обычная луна превращается в кровавую.",
+          "en": "Nyxel Visual: a new Eternal Tsukuyomi sky - the usual moon turns blood red.",
+          "uk": "Nyxel Visual: нове небо «Вічне Цукуйомі» - звичайний місяць перетворюється на кривавий."
+        },
+        {
+          "ru": "Nyxel Visual: новое убийство «Эррор Санс» - выходит из портала, забирает душу и уносит её к себе. Персонажа создала художница CrayonQueen (loverofpiggies), все права принадлежат ей.",
+          "en": "Nyxel Visual: a new Error Sans kill - he steps out of a portal, takes the soul and carries it away. The character was created by the artist CrayonQueen (loverofpiggies), all rights belong to her.",
+          "uk": "Nyxel Visual: нове вбивство «Еррор Санс» - виходить із порталу, забирає душу й несе її до себе. Персонажа створила художниця CrayonQueen (loverofpiggies), усі права належать їй."
+        }
+      ]
+    },
+    {
       "version": "0.4.0-beta.1",
       "notes": [
         {
