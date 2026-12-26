@@ -2,6 +2,31 @@
   "schema": 1,
   "client": [
     {
+      "version": "0.12.0-beta.14",
+      "notes": [
+        {
+          "ru": "Nyxel Visual: новое убийство «Кукловод» - костяная рука дёргает жертву за красные нити, перерезает их ножницами и утаскивает тело вверх.",
+          "en": "Nyxel Visual: a new Puppeteer kill - a bony hand pulls the victim by red strings, cuts them with scissors and drags the body up.",
+          "uk": "Nyxel Visual: нове вбивство «Ляльковод» - кістяна рука смикає жертву за червоні нитки, перерізає їх ножицями й затягує тіло вгору."
+        },
+        {
+          "ru": "Nyxel Visual: новое убийство «Зеркало» - искажённое отражение выбирается наружу и затаскивает жертву внутрь.",
+          "en": "Nyxel Visual: a new Mirror kill - a twisted reflection climbs out and drags the victim inside.",
+          "uk": "Nyxel Visual: нове вбивство «Дзеркало» - спотворене відображення вибирається назовні й затягує жертву всередину."
+        },
+        {
+          "ru": "Nyxel Visual: убийство «Эррор Санс» стало страшнее.",
+          "en": "Nyxel Visual: the Error Sans kill is scarier now.",
+          "uk": "Nyxel Visual: вбивство «Еррор Санс» стало страшнішим."
+        },
+        {
+          "ru": "Nyxel Visual: новые вещи в разделе «Образ» - фарфоровая маска, плащ с живыми глазами и ворон на плече.",
+          "en": "Nyxel Visual: new things to wear - a porcelain mask, a cloak with living eyes and a raven on the shoulder.",
+          "uk": "Nyxel Visual: нові речі в розділі «Образ» - порцелянова маска, плащ із живими очима та ворон на плечі."
+        }
+      ]
+    },
+    {
       "version": "0.12.0-beta.11",
       "notes": [
         {
