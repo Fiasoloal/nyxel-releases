@@ -2,6 +2,462 @@
   "schema": 1,
   "client": [
     {
+      "version": "1.0.0",
+      "title": {
+        "ru": "Новогоднее обновление",
+        "en": "New Year update",
+        "uk": "Новорічне оновлення"
+      },
+      "notes": [
+        {
+          "ru": "Nyxel Visual: Убийство - «Крампус». Вылезает из-под земли, опутывает врага цепями и уносит в мешке.",
+          "en": "Nyxel Visual: Kill - \"Krampus\". Climbs out of the ground, wraps the enemy in chains and carries them off in a sack.",
+          "uk": "Nyxel Visual: Вбивство - «Крампус». Вилазить з-під землі, обплутує ворога ланцюгами й забирає в мішку.",
+          "picture": "kill-krampus",
+          "title": {
+            "ru": "Крампус",
+            "en": "Krampus",
+            "uk": "Крампус"
+          },
+          "place": {
+            "ru": "Убийство",
+            "en": "Kill",
+            "uk": "Вбивство"
+          },
+          "about": {
+            "ru": "Вылезает из-под земли, опутывает врага цепями и уносит в мешке.",
+            "en": "Climbs out of the ground, wraps the enemy in chains and carries them off in a sack.",
+            "uk": "Вилазить з-під землі, обплутує ворога ланцюгами й забирає в мішку."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Плащ - «Вязаный шарф». Полосатый зимний шарф, который развевается на бегу.",
+          "en": "Nyxel Visual: Cape - \"Knitted scarf\". A striped winter scarf that flutters as you run.",
+          "uk": "Nyxel Visual: Плащ - «В’язаний шарф». Смугастий зимовий шарф, що розвівається на бігу.",
+          "picture": "cape-knit",
+          "title": {
+            "ru": "Вязаный шарф",
+            "en": "Knitted scarf",
+            "uk": "В’язаний шарф"
+          },
+          "place": {
+            "ru": "Плащ",
+            "en": "Cape",
+            "uk": "Плащ"
+          },
+          "about": {
+            "ru": "Полосатый зимний шарф, который развевается на бегу.",
+            "en": "A striped winter scarf that flutters as you run.",
+            "uk": "Смугастий зимовий шарф, що розвівається на бігу."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Шляпа - «Олень». Рога с бубенчиками и светящийся красный нос.",
+          "en": "Nyxel Visual: Hat - \"Reindeer\". Antlers with bells and a glowing red nose.",
+          "uk": "Nyxel Visual: Капелюх - «Олень». Роги з бубонцями та червоний ніс, що світиться.",
+          "picture": "hat-antlers",
+          "title": {
+            "ru": "Олень",
+            "en": "Reindeer",
+            "uk": "Олень"
+          },
+          "place": {
+            "ru": "Шляпа",
+            "en": "Hat",
+            "uk": "Капелюх"
+          },
+          "about": {
+            "ru": "Рога с бубенчиками и светящийся красный нос.",
+            "en": "Antlers with bells and a glowing red nose.",
+            "uk": "Роги з бубонцями та червоний ніс, що світиться."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Образ - «Гирлянда». Обвивает всё тело и мигает, а от удара вспыхивает красным.",
+          "en": "Nyxel Visual: Look - \"Garland\". Wraps your whole body and blinks, and flashes red when you are hit.",
+          "uk": "Nyxel Visual: Образ - «Гірлянда». Обвиває все тіло й блимає, а від удару спалахує червоним.",
+          "picture": "garland-",
+          "title": {
+            "ru": "Гирлянда",
+            "en": "Garland",
+            "uk": "Гірлянда"
+          },
+          "place": {
+            "ru": "Образ",
+            "en": "Look",
+            "uk": "Образ"
+          },
+          "about": {
+            "ru": "Обвивает всё тело и мигает, а от удара вспыхивает красным.",
+            "en": "Wraps your whole body and blinks, and flashes red when you are hit.",
+            "uk": "Обвиває все тіло й блимає, а від удару спалахує червоним."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Лепестки - «Снежинки». Крупные снежинки кружатся вокруг и ложатся на землю.",
+          "en": "Nyxel Visual: Petals - \"Snowflakes\". Big snowflakes swirl around you and settle on the ground.",
+          "uk": "Nyxel Visual: Пелюстки - «Сніжинки». Великі сніжинки кружляють навколо й лягають на землю.",
+          "picture": "petal-flakes",
+          "title": {
+            "ru": "Снежинки",
+            "en": "Snowflakes",
+            "uk": "Сніжинки"
+          },
+          "place": {
+            "ru": "Лепестки",
+            "en": "Petals",
+            "uk": "Пелюстки"
+          },
+          "about": {
+            "ru": "Крупные снежинки кружатся вокруг и ложатся на землю.",
+            "en": "Big snowflakes swirl around you and settle on the ground.",
+            "uk": "Великі сніжинки кружляють навколо й лягають на землю."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: След - «Подарки». За тобой остаются следы на снегу и прыгают подарки.",
+          "en": "Nyxel Visual: Trail - \"Gifts\". You leave footprints in the snow and bouncing gifts behind you.",
+          "uk": "Nyxel Visual: Слід - «Подарунки». За тобою лишаються сліди на снігу й стрибають подарунки.",
+          "picture": "trail-gifts",
+          "title": {
+            "ru": "Подарки",
+            "en": "Gifts",
+            "uk": "Подарунки"
+          },
+          "place": {
+            "ru": "След",
+            "en": "Trail",
+            "uk": "Слід"
+          },
+          "about": {
+            "ru": "За тобой остаются следы на снегу и прыгают подарки.",
+            "en": "You leave footprints in the snow and bouncing gifts behind you.",
+            "uk": "За тобою лишаються сліди на снігу й стрибають подарунки."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Цифры урона - «Леденцы». Полосатые цифры, а на крите ещё и бантик.",
+          "en": "Nyxel Visual: Damage numbers - \"Candy canes\". Striped digits, with a bow on critical hits.",
+          "uk": "Nyxel Visual: Цифри шкоди - «Льодяники». Смугасті цифри, а на криті ще й бантик.",
+          "picture": "num-candy",
+          "title": {
+            "ru": "Леденцы",
+            "en": "Candy canes",
+            "uk": "Льодяники"
+          },
+          "place": {
+            "ru": "Цифры урона",
+            "en": "Damage numbers",
+            "uk": "Цифри шкоди"
+          },
+          "about": {
+            "ru": "Полосатые цифры, а на крите ещё и бантик.",
+            "en": "Striped digits, with a bow on critical hits.",
+            "uk": "Смугасті цифри, а на криті ще й бантик."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Небо и туман - «Глаз в небе». Огромный глаз смотрит на тебя сверху.",
+          "en": "Nyxel Visual: Sky and haze - \"Eye in the sky\". A giant eye watches you from above.",
+          "uk": "Nyxel Visual: Небо і туман - «Око в небі». Величезне око дивиться на тебе згори.",
+          "picture": "heaven-eye",
+          "title": {
+            "ru": "Глаз в небе",
+            "en": "Eye in the sky",
+            "uk": "Око в небі"
+          },
+          "place": {
+            "ru": "Небо и туман",
+            "en": "Sky and haze",
+            "uk": "Небо і туман"
+          },
+          "about": {
+            "ru": "Огромный глаз смотрит на тебя сверху.",
+            "en": "A giant eye watches you from above.",
+            "uk": "Величезне око дивиться на тебе згори."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Круг на земле - «Паутина». Паутина расходится под ногами.",
+          "en": "Nyxel Visual: Ring on the ground - \"Web\". A web spreads under your feet.",
+          "uk": "Nyxel Visual: Коло на землі - «Павутина». Павутина розходиться під ногами.",
+          "picture": "ring-web",
+          "title": {
+            "ru": "Паутина",
+            "en": "Web",
+            "uk": "Павутина"
+          },
+          "place": {
+            "ru": "Круг на земле",
+            "en": "Ring on the ground",
+            "uk": "Коло на землі"
+          },
+          "about": {
+            "ru": "Паутина расходится под ногами.",
+            "en": "A web spreads under your feet.",
+            "uk": "Павутина розходиться під ногами."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Круг на земле - «Трещины с лавой». Земля под тобой трескается и светится.",
+          "en": "Nyxel Visual: Ring on the ground - \"Lava cracks\". The ground cracks and glows beneath you.",
+          "uk": "Nyxel Visual: Коло на землі - «Тріщини з лавою». Земля під тобою тріскається і світиться.",
+          "picture": "ring-lava",
+          "title": {
+            "ru": "Трещины с лавой",
+            "en": "Lava cracks",
+            "uk": "Тріщини з лавою"
+          },
+          "place": {
+            "ru": "Круг на земле",
+            "en": "Ring on the ground",
+            "uk": "Коло на землі"
+          },
+          "about": {
+            "ru": "Земля под тобой трескается и светится.",
+            "en": "The ground cracks and glows beneath you.",
+            "uk": "Земля під тобою тріскається і світиться."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Круг на земле - «Глаз под ногами». Под ногами открывается глаз.",
+          "en": "Nyxel Visual: Ring on the ground - \"Eye underfoot\". An eye opens under your feet.",
+          "uk": "Nyxel Visual: Коло на землі - «Око під ногами». Під ногами відкривається око.",
+          "picture": "ring-eye",
+          "title": {
+            "ru": "Глаз под ногами",
+            "en": "Eye underfoot",
+            "uk": "Око під ногами"
+          },
+          "place": {
+            "ru": "Круг на земле",
+            "en": "Ring on the ground",
+            "uk": "Коло на землі"
+          },
+          "about": {
+            "ru": "Под ногами открывается глаз.",
+            "en": "An eye opens under your feet.",
+            "uk": "Під ногами відкривається око."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Удар - «Удар когтями». След от когтей остаётся прямо на враге.",
+          "en": "Nyxel Visual: Hit - \"Claws\". Claw marks stay right on the enemy.",
+          "uk": "Nyxel Visual: Удар - «Удар кігтями». Слід від кігтів лишається просто на ворогові.",
+          "picture": "hit-claws",
+          "title": {
+            "ru": "Удар когтями",
+            "en": "Claws",
+            "uk": "Удар кігтями"
+          },
+          "place": {
+            "ru": "Удар",
+            "en": "Hit",
+            "uk": "Удар"
+          },
+          "about": {
+            "ru": "След от когтей остаётся прямо на враге.",
+            "en": "Claw marks stay right on the enemy.",
+            "uk": "Слід від кігтів лишається просто на ворогові."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Удар - «Кровавый разрез». Красный разрез на теле врага.",
+          "en": "Nyxel Visual: Hit - \"Bloody cut\". A red cut across the enemy.",
+          "uk": "Nyxel Visual: Удар - «Кривавий розріз». Червоний розріз на тілі ворога.",
+          "picture": "hit-blood",
+          "title": {
+            "ru": "Кровавый разрез",
+            "en": "Bloody cut",
+            "uk": "Кривавий розріз"
+          },
+          "place": {
+            "ru": "Удар",
+            "en": "Hit",
+            "uk": "Удар"
+          },
+          "about": {
+            "ru": "Красный разрез на теле врага.",
+            "en": "A red cut across the enemy.",
+            "uk": "Червоний розріз на тілі ворога."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Удар - «Чёрная вспышка». Чёрно-красный разряд в месте удара.",
+          "en": "Nyxel Visual: Hit - \"Black flash\". A black and red discharge where you strike.",
+          "uk": "Nyxel Visual: Удар - «Чорний спалах». Чорно-червоний розряд у місці удару.",
+          "picture": "hit-dark",
+          "title": {
+            "ru": "Чёрная вспышка",
+            "en": "Black flash",
+            "uk": "Чорний спалах"
+          },
+          "place": {
+            "ru": "Удар",
+            "en": "Hit",
+            "uk": "Удар"
+          },
+          "about": {
+            "ru": "Чёрно-красный разряд в месте удара.",
+            "en": "A black and red discharge where you strike.",
+            "uk": "Чорно-червоний розряд у місці удару."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Удар - «Глитч». Враг рябит, как сломанный экран.",
+          "en": "Nyxel Visual: Hit - \"Glitch\". The enemy flickers like a broken screen.",
+          "uk": "Nyxel Visual: Удар - «Глітч». Ворог рябить, як зламаний екран.",
+          "picture": "hit-glitch",
+          "title": {
+            "ru": "Глитч",
+            "en": "Glitch",
+            "uk": "Глітч"
+          },
+          "place": {
+            "ru": "Удар",
+            "en": "Hit",
+            "uk": "Удар"
+          },
+          "about": {
+            "ru": "Враг рябит, как сломанный экран.",
+            "en": "The enemy flickers like a broken screen.",
+            "uk": "Ворог рябить, як зламаний екран."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Цифры урона - «Кровь». Кровавые цифры урона.",
+          "en": "Nyxel Visual: Damage numbers - \"Blood\". Bloody damage numbers.",
+          "uk": "Nyxel Visual: Цифри шкоди - «Кров». Криваві цифри шкоди.",
+          "picture": "num-blood",
+          "title": {
+            "ru": "Кровь",
+            "en": "Blood",
+            "uk": "Кров"
+          },
+          "place": {
+            "ru": "Цифры урона",
+            "en": "Damage numbers",
+            "uk": "Цифри шкоди"
+          },
+          "about": {
+            "ru": "Кровавые цифры урона.",
+            "en": "Bloody damage numbers.",
+            "uk": "Криваві цифри шкоди."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Цифры урона - «Глитч». Цифры дёргаются и рассыпаются.",
+          "en": "Nyxel Visual: Damage numbers - \"Glitch\". Digits that twitch and fall apart.",
+          "uk": "Nyxel Visual: Цифри шкоди - «Глітч». Цифри смикаються й розсипаються.",
+          "picture": "num-glitch",
+          "title": {
+            "ru": "Глитч",
+            "en": "Glitch",
+            "uk": "Глітч"
+          },
+          "place": {
+            "ru": "Цифры урона",
+            "en": "Damage numbers",
+            "uk": "Цифри шкоди"
+          },
+          "about": {
+            "ru": "Цифры дёргаются и рассыпаются.",
+            "en": "Digits that twitch and fall apart.",
+            "uk": "Цифри смикаються й розсипаються."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Цифры урона - «Комикс». Урон как в комиксах.",
+          "en": "Nyxel Visual: Damage numbers - \"Comic\". Damage straight out of a comic book.",
+          "uk": "Nyxel Visual: Цифри шкоди - «Комікс». Шкода, як у коміксах.",
+          "picture": "num-comic",
+          "title": {
+            "ru": "Комикс",
+            "en": "Comic",
+            "uk": "Комікс"
+          },
+          "place": {
+            "ru": "Цифры урона",
+            "en": "Damage numbers",
+            "uk": "Цифри шкоди"
+          },
+          "about": {
+            "ru": "Урон как в комиксах.",
+            "en": "Damage straight out of a comic book.",
+            "uk": "Шкода, як у коміксах."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Лепестки - «Горящий пепел». Вокруг летает тлеющий пепел.",
+          "en": "Nyxel Visual: Petals - \"Burning ash\". Smouldering ash drifts around you.",
+          "uk": "Nyxel Visual: Пелюстки - «Палаючий попіл». Навколо літає тліючий попіл.",
+          "picture": "petal-ash",
+          "title": {
+            "ru": "Горящий пепел",
+            "en": "Burning ash",
+            "uk": "Палаючий попіл"
+          },
+          "place": {
+            "ru": "Лепестки",
+            "en": "Petals",
+            "uk": "Пелюстки"
+          },
+          "about": {
+            "ru": "Вокруг летает тлеющий пепел.",
+            "en": "Smouldering ash drifts around you.",
+            "uk": "Навколо літає тліючий попіл."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Лепестки - «Бабочки». Вокруг летают бабочки.",
+          "en": "Nyxel Visual: Petals - \"Butterflies\". Butterflies fly around you.",
+          "uk": "Nyxel Visual: Пелюстки - «Метелики». Навколо літають метелики.",
+          "picture": "petal-moths",
+          "title": {
+            "ru": "Бабочки",
+            "en": "Butterflies",
+            "uk": "Метелики"
+          },
+          "place": {
+            "ru": "Лепестки",
+            "en": "Petals",
+            "uk": "Пелюстки"
+          },
+          "about": {
+            "ru": "Вокруг летают бабочки.",
+            "en": "Butterflies fly around you.",
+            "uk": "Навколо літають метелики."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Лепестки - «Перья». Перья медленно падают вниз.",
+          "en": "Nyxel Visual: Petals - \"Feathers\". Feathers slowly fall down.",
+          "uk": "Nyxel Visual: Пелюстки - «Пір'я». Пір’я повільно падає вниз.",
+          "picture": "petal-feathers",
+          "title": {
+            "ru": "Перья",
+            "en": "Feathers",
+            "uk": "Пір'я"
+          },
+          "place": {
+            "ru": "Лепестки",
+            "en": "Petals",
+            "uk": "Пелюстки"
+          },
+          "about": {
+            "ru": "Перья медленно падают вниз.",
+            "en": "Feathers slowly fall down.",
+            "uk": "Пір’я повільно падає вниз."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: оптимизация, игра с эффектами работает быстрее.",
+          "en": "Nyxel Visual: optimisation, the game runs faster with effects on.",
+          "uk": "Nyxel Visual: оптимізація, гра з ефектами працює швидше."
+        }
+      ]
+    },
+    {
       "version": "0.12.0-beta.15",
       "notes": [
         {
@@ -17,22 +473,66 @@
         {
           "ru": "Nyxel Visual: новое убийство «Кукловод» - костяная рука дёргает жертву за красные нити, перерезает их ножницами и утаскивает тело вверх.",
           "en": "Nyxel Visual: a new Puppeteer kill - a bony hand pulls the victim by red strings, cuts them with scissors and drags the body up.",
-          "uk": "Nyxel Visual: нове вбивство «Ляльковод» - кістяна рука смикає жертву за червоні нитки, перерізає їх ножицями й затягує тіло вгору."
+          "uk": "Nyxel Visual: нове вбивство «Ляльковод» - кістяна рука смикає жертву за червоні нитки, перерізає їх ножицями й затягує тіло вгору.",
+          "picture": "kill-puppet",
+          "title": {
+            "ru": "Кукловод",
+            "en": "Puppeteer",
+            "uk": "Ляльковод"
+          },
+          "place": {
+            "ru": "Убийство",
+            "en": "Kill",
+            "uk": "Вбивство"
+          }
         },
         {
           "ru": "Nyxel Visual: новое убийство «Зеркало» - искажённое отражение выбирается наружу и затаскивает жертву внутрь.",
           "en": "Nyxel Visual: a new Mirror kill - a twisted reflection climbs out and drags the victim inside.",
-          "uk": "Nyxel Visual: нове вбивство «Дзеркало» - спотворене відображення вибирається назовні й затягує жертву всередину."
+          "uk": "Nyxel Visual: нове вбивство «Дзеркало» - спотворене відображення вибирається назовні й затягує жертву всередину.",
+          "picture": "kill-mirror",
+          "title": {
+            "ru": "Зеркало",
+            "en": "Mirror",
+            "uk": "Дзеркало"
+          },
+          "place": {
+            "ru": "Убийство",
+            "en": "Kill",
+            "uk": "Вбивство"
+          }
         },
         {
           "ru": "Nyxel Visual: убийство «Эррор Санс» стало страшнее.",
           "en": "Nyxel Visual: the Error Sans kill is scarier now.",
-          "uk": "Nyxel Visual: вбивство «Еррор Санс» стало страшнішим."
+          "uk": "Nyxel Visual: вбивство «Еррор Санс» стало страшнішим.",
+          "picture": "kill-error",
+          "title": {
+            "ru": "Эррор Санс",
+            "en": "Error Sans",
+            "uk": "Еррор Санс"
+          },
+          "place": {
+            "ru": "Убийство",
+            "en": "Kill",
+            "uk": "Вбивство"
+          }
         },
         {
           "ru": "Nyxel Visual: новые вещи в разделе «Образ» - фарфоровая маска, плащ с живыми глазами и ворон на плече.",
           "en": "Nyxel Visual: new things to wear - a porcelain mask, a cloak with living eyes and a raven on the shoulder.",
-          "uk": "Nyxel Visual: нові речі в розділі «Образ» - порцелянова маска, плащ із живими очима та ворон на плечі."
+          "uk": "Nyxel Visual: нові речі в розділі «Образ» - порцелянова маска, плащ із живими очима та ворон на плечі.",
+          "picture": "raven-",
+          "title": {
+            "ru": "Маска, плащ и ворон",
+            "en": "Mask, cloak and raven",
+            "uk": "Маска, плащ і ворон"
+          },
+          "place": {
+            "ru": "Образ",
+            "en": "Look",
+            "uk": "Образ"
+          }
         }
       ]
     },
@@ -42,12 +542,34 @@
         {
           "ru": "Nyxel Visual: новое небо «Вечное Цукуёми» - обычная луна превращается в кровавую.",
           "en": "Nyxel Visual: a new Eternal Tsukuyomi sky - the usual moon turns blood red.",
-          "uk": "Nyxel Visual: нове небо «Вічне Цукуйомі» - звичайний місяць перетворюється на кривавий."
+          "uk": "Nyxel Visual: нове небо «Вічне Цукуйомі» - звичайний місяць перетворюється на кривавий.",
+          "picture": "heaven-tsukuyomi",
+          "title": {
+            "ru": "Вечное Цукуёми",
+            "en": "Eternal Tsukuyomi",
+            "uk": "Вічне Цукуйомі"
+          },
+          "place": {
+            "ru": "Небо и туман",
+            "en": "Sky and haze",
+            "uk": "Небо і туман"
+          }
         },
         {
           "ru": "Nyxel Visual: новое убийство «Эррор Санс» - выходит из портала, забирает душу и уносит её к себе. Персонажа создала художница CrayonQueen (loverofpiggies), все права принадлежат ей.",
           "en": "Nyxel Visual: a new Error Sans kill - he steps out of a portal, takes the soul and carries it away. The character was created by the artist CrayonQueen (loverofpiggies), all rights belong to her.",
-          "uk": "Nyxel Visual: нове вбивство «Еррор Санс» - виходить із порталу, забирає душу й несе її до себе. Персонажа створила художниця CrayonQueen (loverofpiggies), усі права належать їй."
+          "uk": "Nyxel Visual: нове вбивство «Еррор Санс» - виходить із порталу, забирає душу й несе її до себе. Персонажа створила художниця CrayonQueen (loverofpiggies), усі права належать їй.",
+          "picture": "kill-error",
+          "title": {
+            "ru": "Эррор Санс",
+            "en": "Error Sans",
+            "uk": "Еррор Санс"
+          },
+          "place": {
+            "ru": "Убийство",
+            "en": "Kill",
+            "uk": "Вбивство"
+          }
         }
       ]
     },
@@ -63,6 +585,21 @@
     }
   ],
   "launcher": [
+    {
+      "version": "1.3.0",
+      "notes": [
+        {
+          "ru": "После обновления лаунчер сам показывает, что добавили.",
+          "en": "After an update the launcher shows you what was added.",
+          "uk": "Після оновлення лаунчер сам показує, що додали."
+        },
+        {
+          "ru": "Кнопка «Что нового» на главном экране.",
+          "en": "A \"What's new\" button on the main screen.",
+          "uk": "Кнопка «Що нового» на головному екрані."
+        }
+      ]
+    },
     {
       "version": "1.3.0-beta.10",
       "notes": [

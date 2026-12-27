@@ -2,14 +2,14 @@
 
 A Minecraft launcher for Windows. Pick a version, type your nickname and play.
 
-**[Download Nyxel Launcher 1.3.0-beta.10](https://github.com/Fiasoloal/nyxel-releases/raw/main/launcher-1.3.0-beta.10/NyxelLauncher.exe)**
+**[Download Nyxel Launcher 1.3.0](https://github.com/Fiasoloal/nyxel-releases/raw/main/launcher-1.3.0/NyxelLauncher.exe)**
 
-This is a beta, so some things may still change.
+Nyxel Core is still a beta, so some things in it may change.
 
 | | Version |
 |---|---|
-| Nyxel Launcher | 1.3.0-beta.10 |
-| Nyxel Visual | 0.12.0-beta.15 |
+| Nyxel Launcher | 1.3.0 |
+| Nyxel Visual | 1.0.0 |
 | Nyxel Core | 0.4.0-beta.1 |
 
 ## What's inside
