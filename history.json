@@ -2,6 +2,31 @@
   "schema": 1,
   "client": [
     {
+      "version": "1.0.1",
+      "title": {
+        "ru": "Больше FPS в толпе",
+        "en": "More FPS in crowds",
+        "uk": "Більше FPS у натовпі"
+      },
+      "notes": [
+        {
+          "ru": "Nyxel Visual: на людных серверах игра работает быстрее.",
+          "en": "Nyxel Visual: the game runs faster on crowded servers.",
+          "uk": "Nyxel Visual: на людних серверах гра працює швидше."
+        },
+        {
+          "ru": "Nyxel Visual: режимы оптимизации «Средний» и «Максимум» теперь дают заметно больше FPS в толпе.",
+          "en": "Nyxel Visual: the \"Middle\" and \"Maximum\" FPS modes now give noticeably more FPS in crowds.",
+          "uk": "Nyxel Visual: режими оптимізації «Середній» і «Максимум» тепер дають помітно більше FPS у натовпі."
+        },
+        {
+          "ru": "Nyxel Visual: игроки, полностью закрытые стеной, больше не тратят FPS.",
+          "en": "Nyxel Visual: players fully hidden behind a wall no longer cost FPS.",
+          "uk": "Nyxel Visual: гравці, повністю закриті стіною, більше не забирають FPS."
+        }
+      ]
+    },
+    {
       "version": "1.0.0",
       "title": {
         "ru": "Новогоднее обновление",

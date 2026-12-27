@@ -9,7 +9,7 @@ Nyxel Core is still a beta, so some things in it may change.
 | | Version |
 |---|---|
 | Nyxel Launcher | 1.3.0 |
-| Nyxel Visual | 1.0.0 |
+| Nyxel Visual | 1.0.1 |
 | Nyxel Core | 0.4.0-beta.1 |
 
 ## What's inside
