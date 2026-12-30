@@ -2,6 +2,68 @@
   "schema": 1,
   "client": [
     {
+      "version": "1.0.2",
+      "title": {
+        "ru": "Магнум и осмотр предметов",
+        "en": "Magnum and item inspect",
+        "uk": "Магнум і огляд предметів"
+      },
+      "notes": [
+        {
+          "ru": "Nyxel Visual: Персонаж - «Магнум вместо лука». Лук выглядит и звучит как револьвер. Пять цветов, перезарядка и четыре осмотра.",
+          "en": "Nyxel Visual: Character - \"Magnum instead of the bow\". The bow looks and sounds like a revolver. Five colours, a reload and four inspects.",
+          "uk": "Nyxel Visual: Персонаж - «Магнум замість лука». Лук виглядає і звучить як револьвер. П’ять кольорів, перезаряджання й чотири огляди.",
+          "picture": "magnum-black",
+          "title": {
+            "ru": "Магнум вместо лука",
+            "en": "Magnum instead of the bow",
+            "uk": "Магнум замість лука"
+          },
+          "place": {
+            "ru": "Персонаж",
+            "en": "Character",
+            "uk": "Персонаж"
+          },
+          "about": {
+            "ru": "Лук выглядит и звучит как револьвер. Пять цветов, перезарядка и четыре осмотра.",
+            "en": "The bow looks and sounds like a revolver. Five colours, a reload and four inspects.",
+            "uk": "Лук виглядає і звучить як револьвер. П’ять кольорів, перезаряджання й чотири огляди."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Персонаж - «Осмотр предметов». Нажми клавишу осмотра и покрути в руках меч, кирку, топор, лопату или мотыгу.",
+          "en": "Nyxel Visual: Character - \"Item inspect\". Press the inspect key and twirl your sword, pickaxe, axe, shovel or hoe.",
+          "uk": "Nyxel Visual: Персонаж - «Огляд предметів». Натисни клавішу огляду й покрути в руках меч, кирку, сокиру, лопату або мотику.",
+          "picture": "inspect-",
+          "title": {
+            "ru": "Осмотр предметов",
+            "en": "Item inspect",
+            "uk": "Огляд предметів"
+          },
+          "place": {
+            "ru": "Персонаж",
+            "en": "Character",
+            "uk": "Персонаж"
+          },
+          "about": {
+            "ru": "Нажми клавишу осмотра и покрути в руках меч, кирку, топор, лопату или мотыгу.",
+            "en": "Press the inspect key and twirl your sword, pickaxe, axe, shovel or hoe.",
+            "uk": "Натисни клавішу огляду й покрути в руках меч, кирку, сокиру, лопату або мотику."
+          }
+        },
+        {
+          "ru": "Nyxel Visual: Магнум и осмотр видят и другие игроки с Nyxel Visual.",
+          "en": "Nyxel Visual: other players with Nyxel Visual see the Magnum and the inspects too.",
+          "uk": "Nyxel Visual: Магнум і огляд бачать й інші гравці з Nyxel Visual."
+        },
+        {
+          "ru": "Nyxel Visual: аксессуары теперь разложены по категориям.",
+          "en": "Nyxel Visual: accessories are now sorted into categories.",
+          "uk": "Nyxel Visual: аксесуари тепер розкладені за категоріями."
+        }
+      ]
+    },
+    {
       "version": "1.0.1",
       "title": {
         "ru": "Больше FPS в толпе",
